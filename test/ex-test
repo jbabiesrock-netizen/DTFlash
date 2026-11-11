@@ -1,0 +1,13 @@
+const { expect } = require("chai");
+const { ethers } = require("hardhat");
+
+describe("YourContract", function () {
+  it("Should deploy and have correct owner", async function () {
+    const [owner] = await ethers.getSigners();
+    const Contract = await ethers.getContractFactory("YourContract");
+    const contract = await Contract.deploy();
+    await contract.deployed();
+
+    expect(await contract.owner()).to.equal(owner.address);
+  });
+});
