@@ -1,0 +1,27 @@
+{
+  "name": "dtflash",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "taranicole2414",
+  "license": "ISC",
+  "dependencies": {
+    "@aave/core-v3": "^1.19.3",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^22.13.11",
+    "alchemy-sdk": "^3.6.3",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "ethers": "^5.8.0",
+    "hardhat": "^2.26.1"
+  },
+  "directories": {
+    "test": "test"
+  }
+}
